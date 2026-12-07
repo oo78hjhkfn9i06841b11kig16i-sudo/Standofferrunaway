@@ -1,0 +1,6 @@
+{
+  "name": "STANDOFFЕР VS ТИМА",
+  "description": "Многопользовательская аркадная игра STANDOFFЕР VS ТИМА с системой аккаунтов, глобальными событиями и панелью администратора.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
